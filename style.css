@@ -27,6 +27,8 @@ body.home{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
 .panel.dark{background:var(--dark)}
 .panel.light{background:var(--cream);color:#111}
 .narrow{max-width:900px;margin-inline:auto}
+/* Apply, FAQ and Carry List: same cream background as the home page */
+body.cream{background:var(--cream)}
 body.motivation .panel.dark{background:rgba(20,30,42,.8);margin:1.5rem clamp(.5rem,3vw,2.5rem)}
 .split{display:grid;grid-template-columns:minmax(260px,5fr) 7fr;background:var(--dark)}
 .side-img{margin:0;position:relative}
